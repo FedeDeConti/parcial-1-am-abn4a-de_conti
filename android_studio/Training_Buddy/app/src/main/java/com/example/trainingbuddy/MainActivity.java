@@ -1,6 +1,8 @@
 package com.example.trainingbuddy;
 
 import android.os.Bundle;
+import android.widget.Button;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +22,18 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        Button btnGuardarRutina = findViewById(R.id.guardarRutina);
+        btnGuardarRutina.setOnClickListener(v -> {
+            Toast.makeText(this, "Rutina guardada correctamente", Toast.LENGTH_SHORT).show();
+        });
+
+        Button btnCargarRutina = findViewById(R.id.cargarRutina);
+        btnCargarRutina.setOnClickListener(v -> {
+            Toast.makeText(this, "Rutina cargada correctamente", Toast.LENGTH_SHORT).show();
+        });
+
+        
+
     }
 }
