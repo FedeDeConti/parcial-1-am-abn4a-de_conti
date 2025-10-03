@@ -42,6 +42,7 @@
             app:layout_constraintStart_toStartOf="parent"
             tools:layout_editor_absoluteX="8dp">
 
+            <!--TODO Implementar sistema de "avatar" que va evolucionando con el progreso del usuario (Atado a la "ProgressBar" quizás 🤔)-->
             <ImageView
                 android:id="@+id/imagen"
                 android:layout_width="0dp"
@@ -65,12 +66,14 @@
             android:padding="2dp"/>
 
         <ScrollView
+            android:id="@+id/scrollView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:padding="2dp"
             android:layout_margin="2dp">
 
             <LinearLayout
+                android:id="@+id/contenedorRutina"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
@@ -342,10 +345,8 @@
                     app:layout_constraintLeft_toLeftOf="parent">
 
                     <!--Añadir una nueva Fila-->
-
-
                     <com.google.android.material.floatingactionbutton.FloatingActionButton
-                        android:id="@+id/floatingActionButton"
+                        android:id="@+id/fabAgregarFila"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
