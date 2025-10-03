@@ -224,17 +224,17 @@ public class MainActivity extends AppCompatActivity {
         containerRutina.addView(nuevaFila, insertPosition);
 
         updateProgressBar();
-        Toast.makeText(this, "Nueva fila añadida", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "@string/nueva_fila_agregada", Toast.LENGTH_SHORT).show();
     }
 
     private void guardarRutina(){
         //TODO Lógica para guardar la rutina
-        Toast.makeText(this, "Rutina guardada", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "@string/rutina_guardada", Toast.LENGTH_SHORT).show();
     }
 
     private void cargarRutina(){
         //TODO Lógica para cargar la rutina
-        Toast.makeText(this, "Rutina cargada", Toast.LENGTH_SHORT).show();
+        Toast.makeText(this, "@string/rutina_cargada", Toast.LENGTH_SHORT).show();
     }
 
     private void updateProgressBar(){

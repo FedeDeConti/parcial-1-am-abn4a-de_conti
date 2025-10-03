@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">Training Buddy</string>
+    <string name="titulo_rutina">Rutina de %s</string>
+    <string name="ejercicio">Ejercicio</string>
+    <string name="series">Series</string>
+    <string name="repeticiones">Reps.</string>
+    <string name="peso">Peso</string>
+    <string name="completado">¿Completado?</string>
+    <string name="guardar_rutina">Guardar Rutina</string>
+    <string name="cargar_rutina">Cargar Rutina</string>
+    <string name="nueva_fila_agregada">Nueva fila añadida</string>
+    <string name="rutina_guardada">Rutina guardada</string>
+    <string name="rutina_cargada">Rutina cargada</string>
 </resources>

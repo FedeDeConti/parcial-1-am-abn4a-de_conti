@@ -6,8 +6,8 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:padding="2dp"
-    android:layout_margin="2dp"
+    android:padding="@dimen/padding_small"
+    android:layout_margin="@dimen/margin_small"
     tools:context=".MainActivity">
 
 
@@ -15,70 +15,69 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:orientation="vertical"
-        android:layout_margin="2dp"
-        android:padding="2dp">
+        android:layout_margin="@dimen/margin_small"
+        android:padding="@dimen/padding_small">
 
         <TextView
             android:id="@+id/tituloprincipal"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_margin="2dp"
-            android:padding="2dp"
-            android:text="Rutina de {Usuario}"
+            android:layout_margin="@dimen/margin_small"
+            android:padding="@dimen/padding_small"
+            android:text="@string/titulo_rutina"
             android:textAllCaps="true"
-            android:textSize="20sp"
+            android:textSize="@dimen/text_size_large"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintHorizontal_bias="0.497"
-            app:layout_constraintStart_toStartOf="parent"
-            tools:layout_editor_absoluteY="16dp" />
-
-        <androidx.constraintlayout.widget.ConstraintLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="2dp"
-            android:padding="2dp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintHorizontal_bias="0.5"
-            app:layout_constraintStart_toStartOf="parent"
-            tools:layout_editor_absoluteX="8dp">
-
-            <!--TODO Implementar sistema de "avatar" que va evolucionando con el progreso del usuario (Atado a la "ProgressBar" quizás 🤔)-->
-            <ImageView
-                android:id="@+id/imagen"
-                android:layout_width="0dp"
-                android:layout_height="0dp"
-                android:scaleType="centerCrop"
-                app:layout_constraintDimensionRatio="1:1"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent"
-                app:srcCompat="@drawable/peso_bajo"
-                android:contentDescription="Avatar del usuario"/>
-
-        </androidx.constraintlayout.widget.ConstraintLayout>
+            app:layout_constraintStart_toStartOf="parent" />
 
         <ProgressBar
             android:id="@+id/progressBar"
             style="?android:attr/progressBarStyleHorizontal"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_margin="2dp"
-            android:padding="2dp"/>
+            android:layout_margin="@dimen/margin_small"
+            android:padding="@dimen/padding_small"/>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/margin_small"
+            android:padding="@dimen/padding_small"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <!--TODO Implementar sistema de "avatar" que va evolucionando con el progreso del usuario (Atado a la "ProgressBar" quizás 🤔)-->
+            <ImageView
+                android:id="@+id/imagen"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:contentDescription="Avatar del usuario"
+                android:scaleType="centerCrop"
+                app:layout_constraintDimensionRatio="1:1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/peso_bajo" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
 
         <ScrollView
             android:id="@+id/scrollView"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:padding="2dp"
-            android:layout_margin="2dp">
+            android:padding="@dimen/padding_small"
+            android:layout_margin="@dimen/margin_small">
 
             <LinearLayout
                 android:id="@+id/contenedorRutina"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="2dp"
-                android:layout_margin="2dp"
+                android:padding="@dimen/padding_small"
+                android:layout_margin="@dimen/margin_small"
                 app:layout_constraintLeft_toLeftOf="parent">
 
                 <!--Titulo-->
@@ -86,8 +85,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
-                    android:padding="2dp"
-                    android:layout_margin="2dp"
+                    android:padding="@dimen/padding_small"
+                    android:layout_margin="@dimen/margin_small"
                     app:layout_constraintLeft_toLeftOf="parent"
                     tools:layout_editor_absoluteX="1dp"
                     tools:layout_editor_absoluteY="495dp">
@@ -95,48 +94,48 @@
 
                     <TextView
                         android:id="@+id/filaTituloEjercicio"
-                        android:padding="2dp"
-                        android:layout_margin="2dp"
+                        android:padding="@dimen/padding_small"
+                        android:layout_margin="@dimen/margin_small"
                         android:layout_width="wrap_content"
                         android:layout_height="match_parent"
-                        android:textSize="14sp"
-                        android:text="Ejercicio" />
+                        android:textSize="@dimen/text_size_small"
+                        android:text="@string/ejercicio" />
 
                     <TextView
                         android:id="@+id/filaTituloSeries"
-                        android:padding="2dp"
-                        android:layout_margin="2dp"
+                        android:padding="@dimen/padding_small"
+                        android:layout_margin="@dimen/margin_small"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="14sp"
-                        android:text="Series" />
+                        android:textSize="@dimen/text_size_small"
+                        android:text="@string/series" />
 
                     <TextView
                         android:id="@+id/filaTituloRepeticiones"
-                        android:padding="2dp"
-                        android:layout_margin="2dp"
+                        android:padding="@dimen/padding_small"
+                        android:layout_margin="@dimen/margin_small"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="14sp"
-                        android:text="Reps." />
+                        android:textSize="@dimen/text_size_small"
+                        android:text="@string/repeticiones" />
 
                     <TextView
                         android:id="@+id/filaTituloPeso"
-                        android:padding="2dp"
-                        android:layout_margin="2dp"
+                        android:padding="@dimen/padding_small"
+                        android:layout_margin="@dimen/margin_small"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="14sp"
-                        android:text="Peso" />
+                        android:textSize="@dimen/text_size_small"
+                        android:text="@string/peso" />
 
                     <TextView
                         android:id="@+id/filaTituloCompletado"
-                        android:padding="2dp"
-                        android:layout_margin="2dp"
+                        android:padding="@dimen/padding_small"
+                        android:layout_margin="@dimen/margin_small"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:textSize="14sp"
-                        android:text="¿Completado?" />
+                        android:textSize="@dimen/text_size_small"
+                        android:text="@string/completado" />
 
                 </LinearLayout>
 
@@ -145,8 +144,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
-                    android:padding="2dp"
-                    android:layout_margin="2dp"
+                    android:padding="@dimen/padding_small"
+                    android:layout_margin="@dimen/margin_small"
                     app:layout_constraintLeft_toLeftOf="parent">
 
                     <EditText
@@ -194,8 +193,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
-                    android:padding="2dp"
-                    android:layout_margin="2dp"
+                    android:padding="@dimen/padding_small"
+                    android:layout_margin="@dimen/margin_small"
                     app:layout_constraintLeft_toLeftOf="parent">
 
                     <EditText
@@ -243,8 +242,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
-                    android:padding="2dp"
-                    android:layout_margin="2dp"
+                    android:padding="@dimen/padding_small"
+                    android:layout_margin="@dimen/margin_small"
                     app:layout_constraintLeft_toLeftOf="parent">
 
                     <EditText
@@ -292,8 +291,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="horizontal"
-                    android:padding="2dp"
-                    android:layout_margin="2dp"
+                    android:padding="@dimen/padding_small"
+                    android:layout_margin="@dimen/margin_small"
                     app:layout_constraintLeft_toLeftOf="parent">
 
                     <EditText
@@ -339,9 +338,9 @@
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_margin="2dp"
-                    android:padding="2dp"
+                    android:layout_margin="@dimen/margin_small"
                     android:orientation="horizontal"
+                    android:gravity="center_vertical"
                     app:layout_constraintLeft_toLeftOf="parent">
 
                     <!--Añadir una nueva Fila-->
@@ -349,29 +348,27 @@
                         android:id="@+id/fabAgregarFila"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:clickable="true"
-                        android:layout_margin="2dp"
-                        android:padding="2dp"
+                        android:layout_margin="@dimen/margin_small"
+                        android:backgroundTint="@color/colorPrimary"
                         app:srcCompat="@android:drawable/ic_menu_add" />
 
                     <Button
                         android:id="@+id/guardarRutina"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:layout_margin="2dp"
-                        android:padding="2dp"
-                        android:text="Guardar Rutina" />
+                        android:layout_height="58dp"
+                        android:layout_margin="@dimen/margin_small"
+                        android:text="@string/guardar_rutina"
+                        android:backgroundTint="@color/colorPrimary"
+                        style="@style/FlatButton"/>
 
                     <Button
                         android:id="@+id/cargarRutina"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:layout_margin="2dp"
-                        android:padding="2dp"
-                        android:text="Cargar Rutina" />
+                        android:layout_height="58dp"
+                        android:layout_margin="@dimen/margin_small"
+                        android:text="@string/cargar_rutina"
+                        android:backgroundTint="@color/colorPrimary"
+                        style="@style/FlatButton"/>
                 </LinearLayout>
 
             </LinearLayout>
